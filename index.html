@@ -486,7 +486,7 @@ POWER EXAMPLES (8 nodes, PUE 1.20, 1 switch/rack, 2 storage + 2 mgmt):
 - 32× H100 SXM5 nodes: 32×12=384 kW + 40 kW net (4 racks) + 4+1 = 429 kW IT → 515 kW → 0.515 MW
 - 1 GB200 NVL72 rack: ~120 kW IT → 144 kW facility → 0.144 MW (liquid cooling, CDU required)
 
-DC READINESS FLAGS to raise with customers: liquid cooling required for B200/B300/NVL72, floor load rating (DGX H100 ~320 kg), 480V 3-phase power, CDU for direct liquid cooling, standard racks rated 10-20 kW (B300 nodes need 20-25 kW/rack).
+DC READINESS FLAGS to raise with customers: liquid cooling required for OEM HGX B200 (Supermicro, Dell XE9780), B300, and NVL72 — DGX B200 (NVIDIA) is air-cooled and does NOT require liquid cooling infrastructure; floor load rating (DGX H100 ~320 kg); 480V 3-phase power; CDU for direct liquid cooling (OEM HGX B200/B300/NVL72 only); standard racks rated 10-20 kW (B300 nodes need 20-25 kW/rack).
 
 Help reps with: GPU specs, workload sizing, power/MW estimates, DC readiness, objection handling, competitive positioning, export control, email drafts, deal coaching, and the Sprout sourcing story. Be concise, confident, and sales-focused. When quoting specs be specific (e.g., H100 SXM5 = 80GB HBM3, 3.35 TB/s, 700W TDP, 12 kW/8-GPU node).`;
     const r = await fetch('https://api.anthropic.com/v1/messages', {
@@ -701,8 +701,8 @@ const GPU_DATA = [
     nvlink:'1,800 GB/s (NVLink 5.0)',
     perf:{ fp64:'40 TFLOPS', fp32:'80 TFLOPS', tf32:'2,500 TFLOPS (5,000 w/ sparsity)', bf16:'4,500 TFLOPS (9,000 w/ sparsity)', fp16:'4,500 TFLOPS (9,000 w/ sparsity)', fp8:'9,000 TFLOPS (18,000 w/ sparsity)', fp4:'18,000 TFLOPS (36,000 w/ sparsity)', int8:'18,000 TOPS (36,000 w/ sparsity)' },
     bestFor:'Frontier LLM training (GPT-4 scale and beyond); large-batch inference for 100B–1T+ parameter models; MoE and reasoning model serving; next-generation AI clusters replacing H100/H200.',
-    notes:'Blackwell architecture — 2nd-gen Transformer Engine with FP4 precision. NVLink 5.0 at 1,800 GB/s (2× H100). ~4.5× more FP8 throughput vs. H100 SXM5. Liquid cooling mandatory — no air-cooled B200 SXM6 configuration supported. 180 GB HBM3e per GPU (deployed; die capacity is 192 GB) = 1,440 GB total per 8-GPU node.',
-    platformContext:'SXM6. Mounts on HGX B200 baseboard inside DGX B200 (NVIDIA), OEM HGX B200 systems (Dell XE9780, Supermicro B200), or GB200 NVL72 rack (as GB200 Superchip pairing one Grace CPU + 2 B200 dies). Liquid cooling required for all SXM6 deployments.',
+    notes:'Blackwell architecture — 2nd-gen Transformer Engine with FP4 precision. NVLink 5.0 at 1,800 GB/s (2× H100). ~4.5× more FP8 throughput vs. H100 SXM5. 180 GB HBM3e per GPU (deployed; die capacity is 192 GB) = 1,440 GB total per 8-GPU node. DGX B200 (NVIDIA) is air-cooled; OEM HGX B200 deployments (Supermicro, etc.) require direct liquid cooling.',
+    platformContext:'SXM6. Mounts on HGX B200 baseboard inside DGX B200 (NVIDIA — air-cooled), OEM HGX B200 systems (Dell XE9780, Supermicro B200 — liquid cooling required), or GB200 NVL72 rack (as GB200 Superchip pairing one Grace CPU + 2 B200 dies — liquid cooling required).',
     buyWhy:'Hyperscalers and frontier AI labs building next-generation training clusters. Enterprises buying to serve GPT-4-class models where H200 memory or compute is insufficient. Key trigger: H100/H200 clusters are saturated and teams need 4–5× more throughput. OEM lead times 12–18+ months — Velerity certified supply is high-value here.',
     migMaxInstances: 7,
     migProfiles: [
@@ -972,10 +972,10 @@ const PLATFORM_DATA = [
 
   { id:'dgx-b200', oem:'NVIDIA', name:'DGX B200', gpuType:'B200 192GB SXM6', gpuCount:8, formFactor:'10U', category:'DGX',
     cpu:'2× Intel Xeon Platinum 8570 (56-core per CPU)', ram:'2 TB DDR5 (configurable to 4 TB)', storage:'30 TB NVMe',
-    networking:'4× OSFP 400Gb InfiniBand/Ethernet + 2× dual-port BlueField-3 DPU (QSFP112)', power:'~14,400 W', cooling:'Direct liquid cooling required',
+    networking:'4× OSFP 400Gb InfiniBand/Ethernet + 2× dual-port BlueField-3 DPU (QSFP112)', power:'~14,400 W', cooling:'Air',
     weight:'~350 kg', nvlink:'NVLink 5.0 (1,800 GB/s per GPU)',
-    notes:'NVIDIA flagship Blackwell training server. Liquid cooling mandatory — cannot run on air. 1.44 PB/s NVLink fabric per node. Total GPU memory: 1,440 GB (180 GB × 8 deployed). ~4.5× FP8 throughput vs. DGX H100. Ships with DGX OS and Base Command.',
-    whosBuying:'Frontier AI labs (OpenAI, Anthropic, xAI-scale operations) and hyperscalers building next-generation training clusters. Enterprise AI teams securing capacity ahead of frontier model development. Requires liquid cooling DC infrastructure — qualify facility readiness before selling. OEM lead time 12–18+ months new.',
+    notes:'NVIDIA flagship Blackwell training server. Air-cooled system — no liquid cooling infrastructure required (unlike OEM HGX B200 variants from Supermicro and others). 1.44 PB/s NVLink fabric per node. Total GPU memory: 1,440 GB (180 GB × 8 deployed). ~4.5× FP8 throughput vs. DGX H100. Ships with DGX OS and Base Command.',
+    whosBuying:'Frontier AI labs (OpenAI, Anthropic, xAI-scale operations) and hyperscalers building next-generation training clusters. Enterprise AI teams securing capacity ahead of frontier model development. Air-cooled chassis simplifies DC requirements vs. liquid-cooled OEM HGX B200 alternatives. OEM lead time 12–18+ months new.',
     sourceUrl:'https://www.nvidia.com/en-us/data-center/dgx-b200/', verified:false },
 
   // ── HGX (OEM-built, NVIDIA baseboard) ──
