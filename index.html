@@ -1654,34 +1654,34 @@ const RACK_REPORT = {
   dataThrough: 'October 2026',
   url: 'https://www.stoaexchange.com/intelligence/',
   gpuPrices: [
-    { asset:'B200 192GB SXM6', typical:63561, bulk:61000, low:58000, mom:'+N/A', yoy:'+N/A', dealerAsk:72000, liq:'D', limited:true },
-    { asset:'H200 141GB SXM5', typical:40185, bulk:38800, low:36000, mom:'+N/A', yoy:'+N/A', dealerAsk:46000, liq:'C', limited:true },
-    { asset:'H100 SXM5 80GB', typical:27200, bulk:26400, low:24500, mom:'+N/A', yoy:'+N/A', dealerAsk:31500, liq:'C', limited:true },
+    { asset:'B200 192GB SXM6', typical:61348, bulk:58900, low:56000, mom:'+N/A', yoy:'+N/A', dealerAsk:69500, liq:'D', limited:true },
+    { asset:'H200 141GB SXM5', typical:38410, bulk:37100, low:34400, mom:'+N/A', yoy:'+N/A', dealerAsk:43900, liq:'C', limited:true },
+    { asset:'H100 SXM5 80GB', typical:26625, bulk:25850, low:23950, mom:'+N/A', yoy:'+N/A', dealerAsk:30800, liq:'C', limited:true },
     { asset:'RTX Pro 6000 (Workstation)', typical:16500, bulk:15800, low:14200, mom:'+N/A', yoy:'+N/A', dealerAsk:17995, liq:'C', limited:true },
     { asset:'RTX Pro 6000 (Server)', typical:21000, bulk:20500, low:19500, mom:'+N/A', yoy:'+N/A', dealerAsk:21666, liq:'C', limited:true },
-    { asset:'A100 80GB SXM4', typical:13145, bulk:12700, low:11200, mom:'+N/A', yoy:'+N/A', dealerAsk:16000, liq:'B', limited:true },
+    { asset:'A100 80GB SXM4', typical:11213, bulk:10800, low:9500, mom:'+N/A', yoy:'+N/A', dealerAsk:13500, liq:'B', limited:true },
     { asset:'A100 40GB PCIe', typical:3200, bulk:3000, low:2400, mom:'+N/A', yoy:'+N/A', dealerAsk:5500, liq:'C', limited:true },
   ],
   systems: [
-    { platform:'HGX A100 8×80GB SXM4', nodeValue:105160, perGPU:13145, vsPartOut:'+8%', limited:false },
-    { platform:'HGX H100 8×80GB SXM5', nodeValue:217603, perGPU:27200, vsPartOut:'+6%', limited:false },
-    { platform:'HGX H200 8×141GB SXM5', nodeValue:321483, perGPU:40185, vsPartOut:'+4%', limited:false },
-    { platform:'HGX B200 8×180GB SXM6 (new)', nodeValue:508484, perGPU:63561, vsPartOut:'—', limited:true },
-    { platform:'HGX B300 8-GPU SXM6 (new)', nodeValue:567454, perGPU:70932, vsPartOut:'—', limited:true },
+    { platform:'HGX A100 8×80GB SXM4', nodeValue:89704, perGPU:11213, vsPartOut:'+8%', limited:false },
+    { platform:'HGX H100 8×80GB SXM5', nodeValue:213000, perGPU:26625, vsPartOut:'+6%', limited:false },
+    { platform:'HGX H200 8×141GB SXM5', nodeValue:307281, perGPU:38410, vsPartOut:'+4%', limited:false },
+    { platform:'HGX B200 8×180GB SXM6 (new)', nodeValue:490787, perGPU:61348, vsPartOut:'—', limited:true },
+    { platform:'HGX B300 8-GPU SXM6 (new)', nodeValue:590780, perGPU:73848, vsPartOut:'—', limited:true },
   ],
   newEquipment: [
-    { config:'HGX B300 8-GPU node (SXM6)', price:'$567,454' },
-    { config:'HGX B200 8×180GB node (SXM6)', price:'$508,484' },
-    { config:'GB300 NVL72 Rack System', price:'$5,499,340' },
-    { config:'HGX H200 8×141GB (used/refurb reference)', price:'$321,483' },
+    { config:'HGX B300 8-GPU node (SXM6)', price:'$590,780' },
+    { config:'HGX B200 8×180GB node (SXM6)', price:'$490,787' },
+    { config:'GB300 NVL72 Rack System', price:'$5,774,307' },
+    { config:'HGX H200 8×141GB (used/refurb reference)', price:'$307,281' },
     { config:'RTX Pro 6000 Blackwell Workstation 96GB (per card, NVIDIA official)', price:'$16,000' },
     { config:'RTX Pro 6000 Blackwell Server Edition 96GB (per card)', price:'$20,999–$21,666' },
     { config:'RTX Pro 6000 Blackwell Max-Q 96GB (per card, Newegg)', price:'$8,299' },
   ],
   rentalImplied: [
-    { asset:'A100 SXM', rentPerGPUHr:1.82, netAnnualRent:70854, rentalImpliedValue:63263, realNodeValue:105160, impliedVsReal:'0.60×', paybackYears:1.5, limited:true },
-    { asset:'H100 SXM5', rentPerGPUHr:3.19, netAnnualRent:127572, rentalImpliedValue:215865, realNodeValue:217603, impliedVsReal:'0.99×', paybackYears:1.7, limited:true },
-    { asset:'H200 SXM5', rentPerGPUHr:4.67, netAnnualRent:199608, rentalImpliedValue:586246, realNodeValue:321483, impliedVsReal:'1.82×', paybackYears:1.6, limited:true },
+    { asset:'A100 SXM', rentPerGPUHr:1.82, netAnnualRent:70854, rentalImpliedValue:63263, realNodeValue:89704, impliedVsReal:'0.71×', paybackYears:1.3, limited:true },
+    { asset:'H100 SXM5', rentPerGPUHr:3.19, netAnnualRent:127572, rentalImpliedValue:215865, realNodeValue:213000, impliedVsReal:'1.01×', paybackYears:1.7, limited:true },
+    { asset:'H200 SXM5', rentPerGPUHr:4.67, netAnnualRent:199608, rentalImpliedValue:586246, realNodeValue:307281, impliedVsReal:'1.91×', paybackYears:1.5, limited:true },
   ],
   marketOverview: [
     { component:'GPU — Hopper (H100/H200)', index:94, mom:'+2.1%', yoy:null, volume:'4.1×', premium:'+12%', trend:'stable-rising', liq:'B', conf:'A' },
@@ -1775,28 +1775,28 @@ async function renderMarketPrices() {
       model: 'A100',
       label: 'HGX A100 8×80GB Node',
       newOEM:   { price: 199000, note: 'Approx. original MSRP at launch (2021) — unverified' },
-      used:     { price: 105160,  note: 'Stoa Exchange Intelligence · Nov 2026 — point-of-trade realized price' },
+      used:     { price: 89704,  note: 'Stoa Exchange Intelligence · Nov 2026 — point-of-trade realized price' },
       velerity: { price: vel80,  inputId: 'vel-price-80', note: 'Certified refurbished · health report · seller warranty' },
     },
     {
       model: 'H100',
       label: 'HGX H100 8×80GB Node',
       newOEM:   { price: 'N/A (discontinued)', note: 'Superseded by H200/B200 — no longer available new from OEM' },
-      used:     { price: 217603, note: 'Stoa Exchange Intelligence · Nov 2026 — point-of-trade realized price' },
+      used:     { price: 213000, note: 'Stoa Exchange Intelligence · Nov 2026 — point-of-trade realized price' },
       velerity: { price: velH1,  inputId: 'vel-price-h1', note: 'Certified refurbished · health report · seller warranty' },
     },
     {
       model: 'H200',
       label: 'HGX H200 8×141GB Node',
       newOEM:   { price: 340000, note: 'Volume-order new indicative price — market reference' },
-      used:     { price: 321483, note: 'Stoa Exchange Intelligence · Nov 2026 — point-of-trade realized price' },
+      used:     { price: 307281, note: 'Stoa Exchange Intelligence · Nov 2026 — point-of-trade realized price' },
       velerity: { price: velH2,  inputId: 'vel-price-h2', note: 'Certified refurbished · health report · seller warranty' },
     },
     {
       model: 'B200',
       label: 'HGX B200 8×192GB Node (SXM6)',
-      newOEM:   { price: 508484, note: 'Stoa Exchange Intelligence / NVIDIA pricing · Nov 2026 — new supply, liquid cooling required, 10,000 W+ facility power' },
-      used:     { price: 490000, note: 'Secondary market estimate · Nov 2026 — extremely limited supply; most units at or above new price' },
+      newOEM:   { price: 490787, note: 'Stoa Exchange Intelligence · Nov 2026 — new supply, OEM HGX liquid cooling required, 10,000 W+ facility power' },
+      used:     { price: 490000, note: 'Secondary market estimate · Nov 2026 — extremely limited supply; near-new pricing' },
       velerity: { price: velB200, inputId: 'vel-price-b200', note: 'New/early-access Blackwell · 8× B200 192GB SXM6 · NVLink 5.0 · 1,800 GB/s · FP4 · liquid cooling required' },
     },
     {
@@ -1816,7 +1816,7 @@ async function renderMarketPrices() {
     {
       model: 'B300',
       label: 'HGX B300 8×288GB Node (SXM7) — Blackwell Ultra',
-      newOEM:   { price: 720000, note: 'NVIDIA/OEM estimated · 2026 — Blackwell Ultra, liquid cooling required, 2,304 GB GPU memory per node' },
+      newOEM:   { price: 590780, note: 'Stoa Exchange Intelligence · Nov 2026 — Blackwell Ultra, liquid cooling required, 2,304 GB GPU memory per node' },
       used:     { price: 'N/A — Early Access', note: 'No significant secondary market yet (Nov 2026) — new generation' },
       velerity: { price: velB300, inputId: 'vel-price-b300', note: 'Early-access Blackwell Ultra · 8× B300 288GB SXM7 · NVLink 5.0 · FP4 · liquid cooling required' },
     },
@@ -1923,6 +1923,7 @@ async function renderMarketPrices() {
         <div>
           <div class="card-title" style="font-size:17px;margin-bottom:4px">AI Server Node Pricing — New vs. Used vs. Velerity</div>
           <div class="card-sub">Edit Velerity price fields to reflect current inventory. Used prices from Stoa Exchange Intelligence, Nov 2026.</div>
+          <div style="margin-top:8px;font-size:11px;color:var(--text-muted)">&#x1F4C5; Prices last updated: <strong style="color:var(--text-dim)">${R.issue}</strong> &nbsp;·&nbsp; Data through ${R.dataThrough} &nbsp;·&nbsp; <a href="${R.url}" target="_blank" style="color:var(--accent)">stoaexchange.com/intelligence</a></div>
         </div>
       </div>
       <div class="tabs" style="margin-top:16px;margin-bottom:20px">${modelTabs}</div>
@@ -1970,7 +1971,7 @@ async function renderMarketPrices() {
         <thead><tr><th>Configuration</th><th>Indicative New Price</th></tr></thead>
         <tbody>${newRows}</tbody>
       </table></div>
-      <div class="warn-block" style="margin-top:12px;margin-bottom:0">Used H200 nodes ($348,500) currently price <i>above</i> new volume-order H200 (≈$340,000), reflecting scarce new supply — not depreciation reversal.</div>
+      <div class="warn-block" style="margin-top:12px;margin-bottom:0">Used H200 nodes ($307,281) now price <i>below</i> new volume-order H200 (≈$340,000) as of Nov 2026, reflecting normal secondary-market depreciation as supply has normalized.</div>
     </div>
 
     <div class="card">
@@ -4450,7 +4451,7 @@ const TARGET_MARKETS = [
   {
     id: 'a100', gpu: 'A100 80GB SXM4', badge: 'A100',
     headline: 'Established enterprise AI, HPC, and production ML — cost-effective proven compute available now',
-    pricePoint: '$95K–$115K per 8-GPU node (certified refurb)',
+    pricePoint: '$85K–$100K per 8-GPU node (certified refurb)',
     verticals: [
       {
         industry: 'Healthcare & Life Sciences',
@@ -4489,7 +4490,7 @@ const TARGET_MARKETS = [
   {
     id: 'h100', gpu: 'H100 80GB SXM5', badge: 'H100',
     headline: 'Foundation model training, large-scale inference, and next-gen AI infrastructure — the core AI workload GPU',
-    pricePoint: '$200K–$230K per 8-GPU node (certified refurb)',
+    pricePoint: '$195K–$215K per 8-GPU node (certified refurb)',
     verticals: [
       {
         industry: 'AI-Native Tech Companies',
@@ -4536,7 +4537,7 @@ const TARGET_MARKETS = [
   {
     id: 'h200', gpu: 'H200 141GB SXM', badge: 'H200',
     headline: 'Frontier model training, memory-bandwidth-intensive inference, and maximum VRAM deployments',
-    pricePoint: '$310K–$340K per 8-GPU node (certified refurb)',
+    pricePoint: '$290K–$320K per 8-GPU node (certified refurb)',
     verticals: [
       {
         industry: 'Hyperscalers & Tier-1 AI Labs',
@@ -4584,7 +4585,7 @@ const TARGET_MARKETS = [
   {
     id: 'b200', gpu: 'B200 192GB SXM6 / HGX B200', badge: 'B200',
     headline: 'Frontier training and next-gen inference — for buyers whose H100/H200 clusters are saturated or who are building Blackwell-first infrastructure',
-    pricePoint: '~$460K–$490K per 8-GPU node (early access / new)',
+    pricePoint: '~$455K–$485K per 8-GPU node (early access / new)',
     verticals: [
       {
         industry: 'Hyperscalers & Tier-1 AI Labs',
@@ -4702,7 +4703,7 @@ const TARGET_MARKETS = [
   {
     id: 'b300', gpu: 'B300 288GB SXM7 / HGX B300', badge: 'B300',
     headline: 'Blackwell Ultra — 288 GB HBM3e, NVLink 5.0, liquid cooling required. The drop-in capacity upgrade for saturated B200 deployments.',
-    pricePoint: '~$680K per 8-GPU node (early access / est.)',
+    pricePoint: '~$560K–$590K per 8-GPU node (Stoa · Nov 2026)',
     verticals: [
       {
         industry: 'Hyperscalers & Tier-1 AI Labs',
